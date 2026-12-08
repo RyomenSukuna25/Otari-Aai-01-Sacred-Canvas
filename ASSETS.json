@@ -1,0 +1,74 @@
+[
+  {
+    "file": "clay.webp",
+    "dimensions": [
+      600,
+      437
+    ],
+    "source": "AI-generated symbolic art/studio image, not a historical photograph or authentic collection work"
+  },
+  {
+    "file": "gallery.webp",
+    "dimensions": [
+      600,
+      437
+    ],
+    "source": "AI-generated symbolic art/studio image, not a historical photograph or authentic collection work"
+  },
+  {
+    "file": "hero.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "source": "AI-assisted artistic adaptation of supplied portrait"
+  },
+  {
+    "file": "memory.webp",
+    "dimensions": [
+      599,
+      437
+    ],
+    "source": "AI-generated symbolic art/studio image, not a historical photograph or authentic collection work"
+  },
+  {
+    "file": "original.png",
+    "dimensions": [
+      1135,
+      1386
+    ],
+    "source": "User-supplied original, unchanged"
+  },
+  {
+    "file": "painting.webp",
+    "dimensions": [
+      600,
+      438
+    ],
+    "source": "AI-generated symbolic art/studio image, not a historical photograph or authentic collection work"
+  },
+  {
+    "file": "portrait.webp",
+    "dimensions": [
+      1135,
+      1386
+    ],
+    "source": "WebP conversion of original user portrait"
+  },
+  {
+    "file": "sculpture.webp",
+    "dimensions": [
+      599,
+      438
+    ],
+    "source": "AI-generated symbolic art/studio image, not a historical photograph or authentic collection work"
+  },
+  {
+    "file": "studio.webp",
+    "dimensions": [
+      599,
+      437
+    ],
+    "source": "AI-generated symbolic art/studio image, not a historical photograph or authentic collection work"
+  }
+]

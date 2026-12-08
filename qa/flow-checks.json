@@ -1,0 +1,114 @@
+{
+  "1440": {
+    "all_sections_reached": [
+      "home",
+      "journey",
+      "awakening",
+      "living-canvas",
+      "archive",
+      "art-of-seeing",
+      "impact",
+      "manifesto paper",
+      "foundation",
+      "initiatives",
+      "mentor",
+      "media",
+      "contact"
+    ],
+    "autoplay_and_pause": "passed",
+    "footer_reached": true,
+    "canvas_gallery_lighting": true,
+    "overflow": false,
+    "errors": []
+  },
+  "390": {
+    "all_sections_reached": [
+      "home",
+      "journey",
+      "awakening",
+      "living-canvas",
+      "archive",
+      "art-of-seeing",
+      "impact",
+      "manifesto paper",
+      "foundation",
+      "initiatives",
+      "mentor",
+      "media",
+      "contact"
+    ],
+    "autoplay_and_pause": "passed",
+    "footer_reached": true,
+    "canvas_gallery_lighting": true,
+    "overflow": false,
+    "errors": []
+  },
+  "320": {
+    "all_sections_reached": [
+      "home",
+      "journey",
+      "awakening",
+      "living-canvas",
+      "archive",
+      "art-of-seeing",
+      "impact",
+      "manifesto paper",
+      "foundation",
+      "initiatives",
+      "mentor",
+      "media",
+      "contact"
+    ],
+    "autoplay_and_pause": "not timed",
+    "footer_reached": true,
+    "canvas_gallery_lighting": true,
+    "overflow": false,
+    "errors": []
+  },
+  "768": {
+    "all_sections_reached": [
+      "home",
+      "journey",
+      "awakening",
+      "living-canvas",
+      "archive",
+      "art-of-seeing",
+      "impact",
+      "manifesto paper",
+      "foundation",
+      "initiatives",
+      "mentor",
+      "media",
+      "contact"
+    ],
+    "autoplay_and_pause": "not timed",
+    "footer_reached": true,
+    "canvas_gallery_lighting": true,
+    "overflow": false,
+    "errors": []
+  },
+  "1024": {
+    "all_sections_reached": [
+      "home",
+      "journey",
+      "awakening",
+      "living-canvas",
+      "archive",
+      "art-of-seeing",
+      "impact",
+      "manifesto paper",
+      "foundation",
+      "initiatives",
+      "mentor",
+      "media",
+      "contact"
+    ],
+    "autoplay_and_pause": "not timed",
+    "footer_reached": true,
+    "canvas_gallery_lighting": true,
+    "overflow": false,
+    "errors": []
+  },
+  "wheel_scroll_beyond_journey": "passed at 1440px",
+  "direct_file_navigation": "blocked by environment administrator; identical HTML tested via set_content"
+}

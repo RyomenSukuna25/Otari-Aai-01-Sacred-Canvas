@@ -1,0 +1,202 @@
+{
+  "1440": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "brush_mask_alpha": [
+      0.96755,
+      0.97844,
+      0.96313,
+      0.99591,
+      0.9945
+    ],
+    "glaze_rgb": [
+      [
+        172,
+        74,
+        81
+      ],
+      [
+        217,
+        139,
+        73
+      ],
+      [
+        203,
+        177,
+        123
+      ],
+      [
+        89,
+        99,
+        94
+      ],
+      [
+        67,
+        50,
+        50
+      ]
+    ],
+    "undo_reset": true,
+    "light_and_lens": true,
+    "tour_and_gallery": "passed",
+    "no_overflow": true,
+    "errors": []
+  },
+  "390": {
+    "viewport": [
+      390,
+      844
+    ],
+    "brush_mask_alpha": [
+      0.96792,
+      0.97869,
+      0.96356,
+      0.99602,
+      0.9946
+    ],
+    "glaze_rgb": [
+      [
+        172,
+        74,
+        81
+      ],
+      [
+        217,
+        139,
+        73
+      ],
+      [
+        203,
+        177,
+        123
+      ],
+      [
+        89,
+        99,
+        94
+      ],
+      [
+        67,
+        50,
+        50
+      ]
+    ],
+    "undo_reset": true,
+    "light_and_lens": true,
+    "tour_and_gallery": "passed",
+    "no_overflow": true,
+    "errors": []
+  },
+  "320": {
+    "viewport": [
+      320,
+      740
+    ],
+    "brush_mask_alpha": [
+      0.96828,
+      0.99469
+    ],
+    "glaze_rgb": [
+      [
+        172,
+        74,
+        81
+      ],
+      [
+        67,
+        50,
+        50
+      ]
+    ],
+    "undo_reset": true,
+    "light_and_lens": true,
+    "tour_and_gallery": "not tested",
+    "no_overflow": true,
+    "errors": []
+  },
+  "768": {
+    "viewport": [
+      768,
+      1024
+    ],
+    "brush_mask_alpha": [
+      0.96754,
+      0.99451
+    ],
+    "glaze_rgb": [
+      [
+        172,
+        74,
+        81
+      ],
+      [
+        67,
+        50,
+        50
+      ]
+    ],
+    "undo_reset": true,
+    "light_and_lens": true,
+    "tour_and_gallery": "not tested",
+    "no_overflow": true,
+    "errors": []
+  },
+  "1024": {
+    "viewport": [
+      1024,
+      768
+    ],
+    "brush_mask_alpha": [
+      0.96758,
+      0.99449
+    ],
+    "glaze_rgb": [
+      [
+        172,
+        74,
+        81
+      ],
+      [
+        67,
+        50,
+        50
+      ]
+    ],
+    "undo_reset": true,
+    "light_and_lens": true,
+    "tour_and_gallery": "not tested",
+    "no_overflow": true,
+    "errors": []
+  },
+  "844": {
+    "viewport": [
+      844,
+      390
+    ],
+    "brush_mask_alpha": [
+      0.96764,
+      0.9945
+    ],
+    "glaze_rgb": [
+      [
+        172,
+        74,
+        81
+      ],
+      [
+        67,
+        50,
+        50
+      ]
+    ],
+    "undo_reset": true,
+    "light_and_lens": true,
+    "tour_and_gallery": "not tested",
+    "no_overflow": true,
+    "errors": []
+  },
+  "reduced_motion": "passed",
+  "no_js": "passed"
+}
